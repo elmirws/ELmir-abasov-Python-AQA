@@ -1,0 +1,13 @@
+Task 2: Bracket Sequence Analysis
+
+Given sequence: [((())()(())]]
+
+Answer 1: No, this sequence is NOT correct.
+
+Answer 2: To make it correct, replace the last ] with )
+Correct sequence: [((())()(()))]
+
+Explanation:
+- Opening ( - 6, closing ) - only 4
+- Opening [ - 1, closing ] - 2
+After the fix, all brackets are balanced.
